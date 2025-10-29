@@ -1,0 +1,143 @@
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+}
+
+/* Header */
+.site-header {
+  background: #333;
+  color: #fff;
+  padding: 20px 0;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.site-nav a {
+  color: #fff;
+  margin-left: 1rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Toggle de vistas */
+.view-toggle {
+  margin: 15px 0;
+}
+.view-toggle button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.view-toggle button.active {
+  background: #333;
+  color: #fff;
+}
+
+/* Tabla CRUD */
+.tabla-scroll {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+
+/* Botón flotante de agregar */
+.add-button {
+  position: fixed;
+  bottom: 30px;
+  right: 25px;
+  background: green;
+  color: #fff;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Modales <dialog> centrados */
+dialog {
+  position: fixed;           /* respecto a la ventana */
+  top: 50%;                  /* 50% desde arriba */
+  left: 50%;                 /* 50% desde la izquierda */
+  transform: translate(-50%, -50%); /* centrar */
+  max-width: 500px;          /* ancho máximo */
+  width: 90%;                /* ancho responsivo */
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+}
+
+/* Fondo semitransparente */
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Espaciado interno del contenido */
+dialog article {
+  padding: 20px;
+  margin: 0 auto; /* opcional, centra el contenido interno */
+}
+dialog header {
+  margin-bottom: 10px;
+}
+dialog form input,
+dialog form button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Galería de tarjetas */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.card img {
+  width: 100%;
+  border-radius: 5px 5px 0 0;
+}
+.card-info {
+  padding: 10px;
+}
+.card-info h3 {
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+.card-info p {
+  color: green;
+  font-weight: bold;
+}
+
+/* Ocultar secciones */
+.hidden {
+  display: none;
+}
